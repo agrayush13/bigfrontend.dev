@@ -1,6 +1,6 @@
 ## BFE.dev practice
 
-Polyfills, JS utilities, and frontend interview problems — implemented from scratch with tests.
+Polyfills, JS utilities, and frontend interview problems - implemented from scratch with tests.
 
 Reps from [BFE.dev](https://bigfrontend.dev), focused on idiomatic JS and edge-case handling under timed conditions.
 
