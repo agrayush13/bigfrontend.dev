@@ -10,7 +10,7 @@ Reps from [BFE.dev](https://bigfrontend.dev), focused on idiomatic JS and edge-c
 Each folder has the implementation and its test file.
 
 ### Run tests
-\`\`\`
-npm install
-npm test
-\`\`\`
+```
+  npm install
+  npm test
+```
