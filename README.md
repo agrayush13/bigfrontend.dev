@@ -1,4 +1,4 @@
-## BFE.dev practice
+## JS Polyfills practice
 
 Polyfills, JS utilities, and frontend interview problems - implemented from scratch with tests.
 
